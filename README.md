@@ -8,7 +8,7 @@ The program works locally at the specific process level (without drivers) and do
 
 ## macOS
 
-This fork adds a separate program that brings Direct mode (voice only) to macOS. See [mac/README.md](mac/README.md).
+This fork adds a separate program that brings Direct mode (voice and video, no proxy) to macOS. See [mac/README.md](mac/README.md).
 
 ## Installation
 
@@ -18,7 +18,7 @@ The latest version of the program can be downloaded from the [latest release pag
 
 For an easier setup, use the included installer `drover.exe`. Run the program and fill in the proxy settings, then click **Install** to automatically place the necessary files in the correct folder.
 
-In regions like the UAE, where Discord works but voice chat is blocked, you can use **Direct mode** to bypass voice chat restrictions without a proxy.
+On networks where Discord works but voice chat is blocked, you can use **Direct mode** to bypass voice chat restrictions without a proxy.
 
 To uninstall the program and remove all associated files, run `drover.exe` again and click **Uninstall**.
 

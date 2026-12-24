@@ -1,6 +1,6 @@
-// discord-drover-mac: voice-only "direct mode" for Discord on macOS.
+// discord-drover-mac: "direct mode" for Discord voice and video on macOS.
 //
-// pf routes Discord's voice UDP into a utun device. For every new flow the relay
+// pf routes Discord's voice and video UDP into a utun device. For every new flow the relay
 // opens an ordinary UDP socket, sends two 1-byte datagrams (0x00, 0x01), waits
 // 50 ms and then passes traffic through unchanged. Replies are handed back to
 // the app through a raw socket. Discord itself is not modified.
