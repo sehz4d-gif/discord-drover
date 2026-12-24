@@ -6,6 +6,10 @@ Additionally, the program slightly modifies Discord's outgoing UDP traffic, whic
 
 The program works locally at the specific process level (without drivers) and does not affect the operating system globally. This approach serves as an alternative to using a global VPN (such as TUN interfaces and others).
 
+## macOS
+
+This fork adds a separate program that brings Direct mode (voice only) to macOS. See [mac/README.md](mac/README.md).
+
 ## Installation
 
 The latest version of the program can be downloaded from the [latest release page](https://github.com/hdrover/discord-drover/releases/latest).
